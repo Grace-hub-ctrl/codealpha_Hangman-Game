@@ -1,0 +1,6 @@
+{
+  "name": "Python Hangman Console",
+  "description": "A simple text-based Hangman game written in Python, featuring an elegant, interactive terminal simulator to run and view the script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
